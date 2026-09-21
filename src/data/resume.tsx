@@ -11,7 +11,7 @@ export const DATA = {
     "Results-driven engineer skilled in Python and SQL, with experience building scalable data pipelines and software applications.",
   summary:
     "Results driven engineer with experience in building scalable data pipelines and software applications. Skilled in Python, SQL, and cloud platforms with strong knowledge of algorithms, databases, and distributed systems. Dedicated to turning business needs into efficient technical solutions in data processing and application development. Collaborative team player focused on clean code and high performance systems.",
-  avatarUrl: "/varavroom.jpeg",
+  avatarUrl: "/varavroom.jpg",
   skills: [
     "Python",
     "SQL",
@@ -65,14 +65,26 @@ export const DATA = {
 
   work: [
     {
-company: "Salesforce",
+      company: "HCLTech",
+      href: "https://www.HCLTech.com/",
+      badges: [],
+      location: "Bengaluru, IN",
+      title: "Data Engineer",
+      logoUrl: "/hcltech.jpg",
+      start: "June 2026",
+      end: "Present",
+      description:
+        "Working on a Salesforce client project, developing and maintaining ETL/ELT data pipelines for reliable data ingestion and transformation across enterprise systems. Build Python automation scripts to extract, process, and validate data from REST APIs, reducing manual data-processing effort by 20%. Maintain and enhance Failsafe, a Python-based automation that uses APIs and AI-assisted error classification to identify and handle failed Informatica IICS task flows every 5 minutes. Develop PySpark scripts to extract data from Amazon Redshift, perform transformations and data processing, and write processed data to Azure Data Lake Storage (ADLS).",
+    },
+    {
+      company: "Salesforce",
       href: "https://www.salesforce.com/",
       badges: [],
       location: "Bengaluru, IN",
       title: "Data Engineer Intern",
       logoUrl: "/salesforce.jpg",
       start: "Feb 2026",
-      end: "Present",
+      end: "June 2026",
       description:
         "(Transitioned to Salesforce following the acquisition of Informatica) Built automation using IICS Salesforce Connector APIs to generate SQL create/alter scripts, accelerating onboarding of new objects and schema updates. Developed an AI-based solution to compare metadata and detect new fields, reducing manual effort in schema evolution and improving workflow efficiency. Additionally, created an AI-assisted mapping reviewer that extracts metadata via IICS REST APIs and evaluates it against predefined rules, delivering quality scores and actionable suggestions to enhance data pipelines.",
     },
