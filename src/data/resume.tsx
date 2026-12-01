@@ -107,8 +107,8 @@ export const DATA = {
       href: "https://buildspace.so",
       degree: "Bachelor's of Technology in Artificial Intelligence and Data Sceince",
       logoUrl: "/reva.jpg",
-      start: "2025",
-      end: "2021",
+      start: "2021",
+      end: "2025",
     },
     
   ],
